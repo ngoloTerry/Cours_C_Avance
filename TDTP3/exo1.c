@@ -13,13 +13,13 @@ int compare(char* s1, char* s2){
         }
     }
     // On compare les deux caratères différents. Suivi le résultat, on retourne la bonne valeur
-    if(s1[i]>s2[i]){
+    if(s1[i]>s2[i]){ // s1 > s2 -> -1
         return -1;
     }
-    else if (s1[i]<s2[i]){
+    else if (s1[i]<s2[i]){ // s1 < s2 -> 1
         return 1;
     }
-    return 1;   
+    return 0;   // s1 == s2 -> 0
     
 }
 
